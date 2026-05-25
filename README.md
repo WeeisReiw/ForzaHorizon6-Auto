@@ -6,7 +6,7 @@ A smart bot for automatic credits and XP farming in Forza Horizon 6. Powered by 
 
 ---
 
-## 🇬🇧 Project Description
+## Project Description
 
 The script uses computer vision (OpenCV) for real-time screen analysis and simulates player actions.
 
