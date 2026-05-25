@@ -1,34 +1,38 @@
 [Читать на русском языке](README_RU.md)
 
-🏎️ ForzaHorizon6-Auto
+# 🏎️ ForzaHorizon6-Auto
+
+A smart bot for automatic credits and XP farming in Forza Horizon 6. Powered by OpenCV, it simulates throttle holding and handles restarts automatically.
+
+---
+
+## 🇬🇧 Project Description
+
 The script uses computer vision (OpenCV) for real-time screen analysis and simulates player actions.
 
+### ⌨️ Controls & Hotkeys (Binds)
 
-⌨️ Controls & Hotkeys (Binds)
 The script intercepts keystrokes globally, so the hotkeys will work directly during the game:
+* **`F5`** — **Start**
+* **`F6`** — **Stop**
 
-F5 - Start
+### ⚙️ In-Game Settings
 
-F6 - Stop
+* **Assisted Steering** must be enabled in the game's difficulty settings.
 
+### 🚀 Quick Start (For Players)
 
-⚙️ In-Game Settings
-Assisted Steering must be enabled in the game's difficulty settings.
+1. Go to the **Releases** section on the right side of this page and download the latest `.zip` archive.
+2. Extract the archive into any folder on your PC.
+3. Run the `main.exe` file **as Administrator**.
+4. Press **`F5`** in the race launch menu to start the autopilot and **`F6`** to stop it completely.
 
+### 🛠️ For Developers (Running from Source Code)
 
-✨ Features
-1. Dynamic Navigation: Instantly presses start and restart as soon as the target pixel appears on the screen.
-
-2. Smart Throttle Management: Imitates human input through randomized pauses and micro-releases of the W key.
-   
-
-🛠️ How It Works
-The script cyclically executes the following algorithm:
-
-1. Waiting for Start: Searches the screen for the race start button (start_race_btn.png) and presses Enter.
-
-2. Active Phase: Begins holding down the gas pedal (W).
-
-3. Trigger Control: Concurrently with driving, checks the screen for the finish menu (finish_menu.png).
-
-4. Fast Restart: Upon finishing, releases the gas, presses X, waits for the confirmation dialog (confirm_yes.png), clicks Enter, and instantly goes for a new lap.
+If you want to run the bot directly via Python:
+* Windows OS and Python 3.10+ are required.
+* Install the dependencies:
+  ```bash
+  pip install opencv-python numpy pydirectinput keyboard mss
+  ```
+* Run the script: `python main.py` (also as Administrator).
